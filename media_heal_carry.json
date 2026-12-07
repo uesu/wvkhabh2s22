@@ -1,1 +1,99 @@
-{}
+{
+  "TYPEII_EN_2129878588073869559": {
+    "account": "TYPEII_EN",
+    "first_seen": 1796637800,
+    "last_checked": 1796637800,
+    "message_id": "1579437516325392405",
+    "payload": {
+      "components": [
+        {
+          "accent_color": 1942002,
+          "components": [
+            {
+              "content": "### [TYPE Ⅱ](https://x.com/TYPEII_EN) just tweeted:",
+              "type": 10
+            },
+            {
+              "content": "The Ultimate DA Run by our Producer ZYL.! [Ver 2.0]\n\nSunbringer - Newborn Chain: 65,000 pts / [Adversity] Kusarikku: 44,730 pts\n\nThe tips by ZYL.:\nFor this round, I'm running a team of M2W1 Sunbringer, M1 Ju Fufu (R3 Hellfire Gears), and M1W1 Robin.\n\nFor Sunbringer's Drive Discs, I'd recommend prioritizing hitting 128% CRIT Rate first. I've given Ju Fufu a try after her potential activation, and swapped her to the new Stun Drive Disc set, Bloodwing Nocturne. I also came across a score-optimization video that used her without her signature W-Engine, so I spent some time studying the rotation and timing. That’s why I decided to try M1W0 Ju Fufu this time as well.\n\nRegarding this round of Deadly Assault, the Newborn Chain boss puts more emphasis on handling those yellow flash attacks. That means you'll want to parry with「Mommy」a lot, and when the yellow flashes come in a chain, don't get greedy with Assist Follow-Ups! Miss the yellow flashes, and you might not inflict the Impaired status. You'll be missing out on the stage buffs!\n\nI've tried double spear throw rotation during the enemy's stun window, but ended up going with the smoother Double Chain Attack rotation. Score-optimization tip: It’s best to save the Second Ult for the finisher. As long as the target is still stunned when it is used, Emberburst DMG can be dealt in full. After the enemy is stunned, the First Ult can be used earlier in the rotation. Making flexible use of this mechanic can enable even more stylish plays.\n\nThat Adversity run was slightly less refined, and there's plenty more to experiment, haha~\n\nAnd finally, as always, I'd like to use this video to thank all the players who've been supporting Zenless Zone Zero, as well as the development team who's been working hard on this version!",
+              "type": 10
+            },
+            {
+              "divider": true,
+              "spacing": 1,
+              "type": 14
+            },
+            {
+              "items": [
+                {
+                  "media": {
+                    "url": "https://video.twimg.com/amplify_video/2129764267675312128/vid/avc1/1920x1080/ajsnfH7okXLfwuHi.mp4?tag=29"
+                  }
+                },
+                {
+                  "media": {
+                    "url": "https://video.twimg.com/amplify_video/2129764292115447808/vid/avc1/1920x1080/OYO8Ipst9EFsb4c5.mp4?tag=29"
+                  }
+                }
+              ],
+              "type": 12
+            },
+            {
+              "content": "-# 💬 0 🔁 1 ❤️ 2 👁️ 115   •   🕐 <t:1796637601:f>",
+              "type": 10
+            },
+            {
+              "divider": true,
+              "spacing": 1,
+              "type": 14
+            },
+            {
+              "components": [
+                {
+                  "emoji": {
+                    "animated": true,
+                    "id": "1472388018689282261",
+                    "name": "starwardhmm"
+                  },
+                  "label": "Read Post",
+                  "style": 5,
+                  "type": 2,
+                  "url": "https://fxtwitter.com/TYPEII_EN/status/2129878588073869559"
+                },
+                {
+                  "emoji": {
+                    "animated": true,
+                    "id": "1439878792653832253",
+                    "name": "starward11"
+                  },
+                  "label": "Citlali News",
+                  "style": 5,
+                  "type": 2,
+                  "url": "https://discord.gg/HyrVP9wRXu"
+                },
+                {
+                  "emoji": {
+                    "animated": true,
+                    "id": "1509026327548657914",
+                    "name": "starwardfans"
+                  },
+                  "label": "Donate",
+                  "style": 5,
+                  "type": 2,
+                  "url": "https://ko-fi.com/jieunlatte"
+                }
+              ],
+              "type": 1
+            },
+            {
+              "content": "-# It takes time, tools, hosting and ongoing maintenance to keep the news working. If it helps you stay updated, consider supporting so it can keep improving <a:starwardlove:1570666942233055312>",
+              "type": 10
+            }
+          ],
+          "type": 17
+        }
+      ],
+      "flags": 32768
+    },
+    "runs": 0
+  }
+}
