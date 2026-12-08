@@ -1,1 +1,102 @@
-{}
+{
+  "AKEndfield_2130165475024011699": {
+    "account": "AKEndfield",
+    "first_seen": 1796706187,
+    "last_checked": 1796706187,
+    "message_id": "1579724392949358626",
+    "payload": {
+      "components": [
+        {
+          "accent_color": 1942002,
+          "components": [
+            {
+              "content": "### [Arknights: Endfield](https://x.com/AKEndfield) just tweeted:",
+              "type": 10
+            },
+            {
+              "content": "🏆Winners Announcement\n\nThe event has concluded. Thank you for participating, and congratulations to all the lucky Endministrators!\n\nYou can check the Winners' List via the link below.\nWinners List>>https://drive.google.com/file/d/1bUrjvH2lKy8Q3Y0iujYvEroeCfJGg3hK/view?usp=sharing\n\nWe will contact winners via direct message. Please ensure your account has direct messaging enabled.\n\nThis information will be used solely for reward distribution. \n\n[#ArknightsEndfield](https://x.com/hashtag/ArknightsEndfield) [#Endfield](https://x.com/hashtag/Endfield)",
+              "type": 10
+            },
+            {
+              "divider": true,
+              "spacing": 2,
+              "type": 14
+            },
+            {
+              "content": ">>> [**Quote**](https://x.com/AKEndfield/status/2124104285852152079) from **Arknights: Endfield** ([**@AKEndfield**](https://x.com/AKEndfield))\n\nArknights: Endfield [Meeting You in the World o'Shrooms] Version Trailer\n\n[Honey Waffle Instruction Manual]\nIndications: Hallucinations such as seeing angry mushrooms roll up their sleeves and come at you, Protocol Dataloggers saying hello to you, or mushroom caps stealthily sprouting on your head.\nDosage and Administration: Aim for the forehead. One piece at a time. Throw with all your strength.\nSide Effects: You may feel a little dazed for a short while after regaining consciousness. This product accepts no liability for any such effects.\n\nA single bite, and the sweet dream is over—\nAn Investigation into the Mysterious \"Mushrooms Chasing People Incident\" Begins! As does our adventure — let's go meet those mushrooms!╭(′▽‵)╯",
+              "type": 10
+            },
+            {
+              "items": [
+                {
+                  "media": {
+                    "url": "https://video.twimg.com/amplify_video/2123712503414964224/vid/avc1/1920x1080/Ifwou1dISFREwAtt.mp4?tag=29"
+                  }
+                }
+              ],
+              "type": 12
+            },
+            {
+              "content": "🔽 Original video is ~682 MB — showing a smaller version (~226 MB) so it plays in Discord. [▶️ Watch full quality on X](https://video.twimg.com/amplify_video/2123712503414964224/vid/avc1/3840x2160/oWjXlzD7HliA6r0A.mp4?tag=29)",
+              "type": 10
+            },
+            {
+              "content": "-# 💬 0 🔁 1 ❤️ 18 👁️ 5903   •   🕐 <t:1796706000:f>",
+              "type": 10
+            },
+            {
+              "divider": true,
+              "spacing": 1,
+              "type": 14
+            },
+            {
+              "components": [
+                {
+                  "emoji": {
+                    "animated": true,
+                    "id": "1472388018689282261",
+                    "name": "starwardhmm"
+                  },
+                  "label": "Read Post",
+                  "style": 5,
+                  "type": 2,
+                  "url": "https://fxtwitter.com/AKEndfield/status/2130165475024011699"
+                },
+                {
+                  "emoji": {
+                    "animated": true,
+                    "id": "1439878792653832253",
+                    "name": "starward11"
+                  },
+                  "label": "Citlali News",
+                  "style": 5,
+                  "type": 2,
+                  "url": "https://discord.gg/HyrVP9wRXu"
+                },
+                {
+                  "emoji": {
+                    "animated": true,
+                    "id": "1509026327548657914",
+                    "name": "starwardfans"
+                  },
+                  "label": "Donate",
+                  "style": 5,
+                  "type": 2,
+                  "url": "https://ko-fi.com/jieunlatte"
+                }
+              ],
+              "type": 1
+            },
+            {
+              "content": "-# It takes time, tools, hosting and ongoing maintenance to keep the news working. If it helps you stay updated, consider supporting so it can keep improving <a:starwardlove:1570666942233055312>",
+              "type": 10
+            }
+          ],
+          "type": 17
+        }
+      ],
+      "flags": 32768
+    },
+    "runs": 0
+  }
+}
