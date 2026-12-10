@@ -1,1 +1,98 @@
-{}
+{
+  "NTE_GL_2130860067255902435": {
+    "account": "NTE_GL",
+    "first_seen": 1796871806,
+    "last_checked": 1796871806,
+    "message_id": "1580419022829129880",
+    "payload": {
+      "components": [
+        {
+          "accent_color": 1942002,
+          "components": [
+            {
+              "content": "### [NTE Global](https://x.com/NTE_GL) just tweeted:",
+              "type": 10
+            },
+            {
+              "content": "NTE Version 1.6 PV | Crimson Vows and Final Bows\n\n\"Welcome back to your stage… Your Highness.\"\n\"I look forward… to see how your story ends.\"",
+              "type": 10
+            },
+            {
+              "divider": true,
+              "spacing": 1,
+              "type": 14
+            },
+            {
+              "items": [
+                {
+                  "media": {
+                    "url": "https://video.twimg.com/amplify_video/2130847259902578688/vid/avc1/1920x1080/-azvkZ6SZYp5PoSP.mp4?tag=29"
+                  }
+                }
+              ],
+              "type": 12
+            },
+            {
+              "content": "🔽 Original video is ~767 MB — showing a smaller version (~248 MB) so it plays in Discord. [▶️ Watch full quality on X](https://video.twimg.com/amplify_video/2130847259902578688/vid/avc1/3840x2160/MvE-Ffbk3reZc0rU.mp4?tag=29)",
+              "type": 10
+            },
+            {
+              "content": "-# 💬 1 🔁 3 ❤️ 29 👁️ 5260   •   🕐 <t:1796871604:f>",
+              "type": 10
+            },
+            {
+              "divider": true,
+              "spacing": 1,
+              "type": 14
+            },
+            {
+              "components": [
+                {
+                  "emoji": {
+                    "animated": true,
+                    "id": "1472388018689282261",
+                    "name": "starwardhmm"
+                  },
+                  "label": "Read Post",
+                  "style": 5,
+                  "type": 2,
+                  "url": "https://fxtwitter.com/NTE_GL/status/2130860067255902435"
+                },
+                {
+                  "emoji": {
+                    "animated": true,
+                    "id": "1439878792653832253",
+                    "name": "starward11"
+                  },
+                  "label": "Citlali News",
+                  "style": 5,
+                  "type": 2,
+                  "url": "https://discord.gg/HyrVP9wRXu"
+                },
+                {
+                  "emoji": {
+                    "animated": true,
+                    "id": "1509026327548657914",
+                    "name": "starwardfans"
+                  },
+                  "label": "Donate",
+                  "style": 5,
+                  "type": 2,
+                  "url": "https://ko-fi.com/jieunlatte"
+                }
+              ],
+              "type": 1
+            },
+            {
+              "content": "-# It takes time, tools, hosting and ongoing maintenance to keep the news working. If it helps you stay updated, consider supporting so it can keep improving <a:starwardlove:1570666942233055312>",
+              "type": 10
+            }
+          ],
+          "type": 17
+        }
+      ],
+      "flags": 32768
+    },
+    "runs": 0
+  }
+}
