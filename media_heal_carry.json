@@ -1,1 +1,94 @@
-{}
+{
+  "SilverPalace_EN_2131222457944096823": {
+    "account": "SilverPalace_EN",
+    "first_seen": 1796958207,
+    "last_checked": 1796958207,
+    "message_id": "1580781407536414784",
+    "payload": {
+      "components": [
+        {
+          "accent_color": 1942002,
+          "components": [
+            {
+              "content": "### [Silver Palace](https://x.com/SilverPalace_EN) just tweeted:",
+              "type": 10
+            },
+            {
+              "content": "Silver Palace | TGA 2026 Special Trailer - Through the Flames\n\nIf you are fated to die unheard, if the price be naught but your very self.\nThen with what face shall you go forth?\n\nBurn, then. From this long and dreadful waking—\nWalk into the fire, into the dream, into the very end of night.\nReset the board, nevermore.\n\nGlobal launch on DEC 14. Pre-download is now available: https://silverpalace.onelink.me/2G4v/m02zxphi\n\n[#SilverPalace](https://x.com/hashtag/SilverPalace) [#SilverPalace1214](https://x.com/hashtag/SilverPalace1214)",
+              "type": 10
+            },
+            {
+              "divider": true,
+              "spacing": 1,
+              "type": 14
+            },
+            {
+              "items": [
+                {
+                  "media": {
+                    "url": "https://video.twimg.com/amplify_video/2130872094867288064/vid/avc1/3840x2160/Fdr77-AKTHzpKSbr.mp4?tag=29"
+                  }
+                }
+              ],
+              "type": 12
+            },
+            {
+              "content": "-# 💬 0 🔁 44 ❤️ 128 👁️ 4506   •   🕐 <t:1796958004:f>",
+              "type": 10
+            },
+            {
+              "divider": true,
+              "spacing": 1,
+              "type": 14
+            },
+            {
+              "components": [
+                {
+                  "emoji": {
+                    "animated": true,
+                    "id": "1472388018689282261",
+                    "name": "starwardhmm"
+                  },
+                  "label": "Read Post",
+                  "style": 5,
+                  "type": 2,
+                  "url": "https://fxtwitter.com/SilverPalace_EN/status/2131222457944096823"
+                },
+                {
+                  "emoji": {
+                    "animated": true,
+                    "id": "1439878792653832253",
+                    "name": "starward11"
+                  },
+                  "label": "Citlali News",
+                  "style": 5,
+                  "type": 2,
+                  "url": "https://discord.gg/HyrVP9wRXu"
+                },
+                {
+                  "emoji": {
+                    "animated": true,
+                    "id": "1509026327548657914",
+                    "name": "starwardfans"
+                  },
+                  "label": "Donate",
+                  "style": 5,
+                  "type": 2,
+                  "url": "https://ko-fi.com/jieunlatte"
+                }
+              ],
+              "type": 1
+            },
+            {
+              "content": "-# It takes time, tools, hosting and ongoing maintenance to keep the news working. If it helps you stay updated, consider supporting so it can keep improving <a:starwardlove:1570666942233055312>",
+              "type": 10
+            }
+          ],
+          "type": 17
+        }
+      ],
+      "flags": 32768
+    },
+    "runs": 0
+  }
+}
