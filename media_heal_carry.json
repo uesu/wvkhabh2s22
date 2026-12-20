@@ -2,8 +2,9 @@
   "NTE_GL_2134483936751284589": {
     "account": "NTE_GL",
     "first_seen": 1797735815,
-    "last_checked": 1797735815,
+    "last_checked": 1797736260,
     "message_id": "1584042886536765604",
+    "next_edit_at": 1797737460,
     "payload": {
       "components": [
         {
@@ -89,6 +90,6 @@
       ],
       "flags": 32768
     },
-    "runs": 0
+    "runs": 1
   }
 }
