@@ -1,1 +1,98 @@
-{}
+{
+  "Ananta_EN_2136438447011422261": {
+    "account": "Ananta_EN",
+    "first_seen": 1798201960,
+    "last_checked": 1798201960,
+    "message_id": "1585998245920907306",
+    "payload": {
+      "components": [
+        {
+          "accent_color": 1942002,
+          "components": [
+            {
+              "content": "### [Ananta](https://x.com/Ananta_EN) just tweeted:",
+              "type": 10
+            },
+            {
+              "content": "ANANTA | Always wanted to do that\n\nNo car? Get the ride you want.\nStuck in traffic? Just take it to the skies!\n\nIn ANANTA, live your life, chase your own dream.\n\n[#ANANTA](https://x.com/hashtag/ANANTA) [#ANANTA2027Jan15th](https://x.com/hashtag/ANANTA2027Jan15th)",
+              "type": 10
+            },
+            {
+              "divider": true,
+              "spacing": 1,
+              "type": 14
+            },
+            {
+              "items": [
+                {
+                  "media": {
+                    "url": "https://video.twimg.com/amplify_video/2136433299816103936/vid/avc1/1920x1080/7A9iTMTvZQkvwjIx.mp4?tag=29"
+                  }
+                }
+              ],
+              "type": 12
+            },
+            {
+              "content": "🔽 Original video is ~473 MB — showing a smaller version (~141 MB) so it plays in Discord. [▶️ Watch full quality on X](https://video.twimg.com/amplify_video/2136433299816103936/vid/avc1/3840x2160/xe77yJBuS3z7up4f.mp4?tag=29)",
+              "type": 10
+            },
+            {
+              "content": "-# 💬 9 🔁 33 ❤️ 249 👁️ 6706   •   🕐 <t:1798201593:f>",
+              "type": 10
+            },
+            {
+              "divider": true,
+              "spacing": 1,
+              "type": 14
+            },
+            {
+              "components": [
+                {
+                  "emoji": {
+                    "animated": true,
+                    "id": "1472388018689282261",
+                    "name": "starwardhmm"
+                  },
+                  "label": "Read Post",
+                  "style": 5,
+                  "type": 2,
+                  "url": "https://fxtwitter.com/Ananta_EN/status/2136438447011422261"
+                },
+                {
+                  "emoji": {
+                    "animated": true,
+                    "id": "1439878792653832253",
+                    "name": "starward11"
+                  },
+                  "label": "Citlali News",
+                  "style": 5,
+                  "type": 2,
+                  "url": "https://discord.gg/HyrVP9wRXu"
+                },
+                {
+                  "emoji": {
+                    "animated": true,
+                    "id": "1509026327548657914",
+                    "name": "starwardfans"
+                  },
+                  "label": "Donate",
+                  "style": 5,
+                  "type": 2,
+                  "url": "https://ko-fi.com/jieunlatte"
+                }
+              ],
+              "type": 1
+            },
+            {
+              "content": "-# It takes time, tools, hosting and ongoing maintenance to keep the news working. If it helps you stay updated, consider supporting so it can keep improving <a:starwardlove:1570666942233055312>",
+              "type": 10
+            }
+          ],
+          "type": 17
+        }
+      ],
+      "flags": 32768
+    },
+    "runs": 0
+  }
+}
